@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-27T14:07:34.489Z",
+  "timestamp": "2026-11-27T18:02:02.476Z",
   "baseUrl": "http://127.0.0.1:5173/",
-  "totalChecks": 63,
-  "passedChecks": 63,
+  "totalChecks": 65,
+  "passedChecks": 65,
   "failedChecks": 0,
   "results": [
     {
@@ -108,7 +108,7 @@
     {
       "name": "Desktop Step 4: Modern Lüks (Furnished) loaded & contextual Back=\"Daire Planına Dön\"",
       "passed": true,
-      "details": "src=http://127.0.0.1:5173/assets/rooms/living-bosphorus-modern-luxury-1920w.avif (1920x1072), back=\"←\nDaire Planına Dön\", sha256=414f0ab4bfc0b7..."
+      "details": "src=http://127.0.0.1:5173/assets/rooms/living-bosphorus-modern-luxury-1920w.avif (1920x1072), back=\"←\nDaire Planına Dön\", sha256=664d6b4c552182..."
     },
     {
       "name": "Desktop Step 4: Frameless caption & floating RoomStyleToolbar fit inside 900px viewport with 0 overlap",
@@ -213,7 +213,7 @@
     {
       "name": "Mobile Overflow Check (TOWER)",
       "passed": true,
-      "details": "scrollWidth=390, innerWidth=390 (target <= 390), offenders=[{\"tag\":\"image\",\"testId\":null,\"right\":513,\"width\":637,\"text\":\"\"}]"
+      "details": "scrollWidth=390, innerWidth=390 (target <= 390), offenders=[{\"tag\":\"VIDEO\",\"testId\":\"ambient-hero-video\",\"right\":513,\"width\":637,\"text\":\"\"},{\"tag\":\"image\",\"testId\":null,\"right\":513,\"width\":637,\"text\":\"\"}]"
     },
     {
       "name": "Mobile TOWER: Hero >= 400px, tower-editorial-plaque-mobile visible above TowerFloorSelectorCard, all controls >= 44px",
@@ -289,6 +289,16 @@
       "name": "Desktop Retina (1440x900 @ DPR 2): tower-hero loads 2560w AVIF",
       "passed": true,
       "details": "href=/assets/tower/tower-hero-2560w.avif (2560x1429)"
+    },
+    {
+      "name": "Ambient Hero Video (1440x900): <video> aligns <= 0.5px with SVG <image> and decodes cleanly",
+      "passed": true,
+      "details": "maxDelta=0.000px, readyState=4, 1920x1080, src=http://127.0.0.1:5173/assets/tower/tower-hero-1080p.webm"
+    },
+    {
+      "name": "Ambient Hero Video WCAG 2.2.2 Pause/Play toggle (hero-video-toggle) pauses and resumes cleanly",
+      "passed": true,
+      "details": "afterPause={\"paused\":true,\"ariaPressed\":\"true\"}, afterResume={\"paused\":false,\"ariaPressed\":\"false\"}"
     },
     {
       "name": "Desktop Retina (1440x900 @ DPR 2): living-bosphorus Modern Lüks loads 2560w AVIF",

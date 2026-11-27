@@ -25,7 +25,8 @@ describe('manifest.schema', () => {
       expect(result.data.exteriorStage.image.w2560).toBe('/assets/tower/tower-hero-2560w.webp');
       expect(result.data.exteriorStage.image.avif?.w1920).toBe('/assets/tower/tower-hero-1920w.avif');
       expect(result.data.exteriorStage.image.intrinsicWidth).toBe(2752);
-      expect(result.data.exteriorStage.ambientVideo?.enabled).toBe(false);
+      expect(result.data.exteriorStage.ambientVideo?.enabled).toBe(true);
+      expect(result.data.exteriorStage.ambientVideo?.upperFacadeMaskY).toBe(798);
       expect(result.data.roomGalleries['living-bosphorus']?.portals.length).toBeGreaterThanOrEqual(2);
       expect(result.data.roomGalleries['kitchen-dining']?.portals.length).toBeGreaterThanOrEqual(1);
       expect(result.data.roomGalleries['master-suite']?.portals.length).toBeGreaterThanOrEqual(1);

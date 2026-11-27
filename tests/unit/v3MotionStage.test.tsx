@@ -4,6 +4,7 @@ import path from 'node:path';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { ProjectManifestV1Schema, type ProjectManifestV1 } from '@/domain/schema/manifest.schema';
+import { AmbientHeroVideo } from '@/presentation/stage/AmbientHeroVideo';
 import { DoubleBufferedRoomViewer } from '@/presentation/stage/DoubleBufferedRoomViewer';
 import { RoomPortalOverlay } from '@/presentation/stage/RoomPortalOverlay';
 import { TowerStage } from '@/presentation/stage/TowerStage';
@@ -21,10 +22,19 @@ describe('V3 Motion, Ambient Hero Video & Room Spatial Portals', () => {
   it('keeps <video> unmounted (0 bytes) when ambientVideo.enabled is false and renders elevation leader for activeFloorId', () => {
     const onSelectFloor = vi.fn();
     const onCentroid = vi.fn();
+    const disabledVideoManifest: ProjectManifestV1 = {
+      ...manifest,
+      exteriorStage: {
+        ...manifest.exteriorStage,
+        ambientVideo: manifest.exteriorStage.ambientVideo
+          ? { ...manifest.exteriorStage.ambientVideo, enabled: false }
+          : undefined,
+      },
+    };
 
     render(
       <TowerStage
-        manifest={manifest}
+        manifest={disabledVideoManifest}
         locale="tr"
         hoveredFloorId={null}
         activeFloorId="floor-07"
@@ -41,6 +51,41 @@ describe('V3 Motion, Ambient Hero Video & Room Spatial Portals', () => {
     fireEvent.click(screen.getByTestId('floor-hotspot-floor-05'));
     expect(onCentroid).toHaveBeenCalledTimes(1);
     expect(onSelectFloor).toHaveBeenCalledWith('floor-05');
+  });
+
+  it('mounts <video> with WebM/MP4 sources and reveals WCAG 2.2.2 pause/play toggle when ambientVideo.enabled is true', () => {
+    const onReady = vi.fn();
+    const video = manifest.exteriorStage.ambientVideo;
+    expect(video?.enabled).toBe(true);
+
+    const { container } = render(
+      <AmbientHeroVideo
+        video={video}
+        mediaRect={{ left: 0, top: 0, width: 1440, height: 810, scale: 0.9 }}
+        posterDecoded={true}
+        locale="tr"
+        onVideoReadyChange={onReady}
+      />,
+    );
+
+    const videoEl = screen.getByTestId('ambient-hero-video') as HTMLVideoElement;
+    expect(videoEl).toBeTruthy();
+    expect(videoEl.getAttribute('preload')).toBe('metadata');
+    expect(videoEl.hasAttribute('loop')).toBe(true);
+
+    const sources = Array.from(container.querySelectorAll('source')).map((s) => ({
+      src: s.getAttribute('src'),
+      type: s.getAttribute('type'),
+    }));
+    expect(sources).toEqual([
+      { src: '/assets/tower/tower-hero-1080p.webm', type: 'video/webm' },
+      { src: '/assets/tower/tower-hero-1080p.mp4', type: 'video/mp4' },
+    ]);
+
+    fireEvent.canPlay(videoEl);
+    expect(onReady).toHaveBeenLastCalledWith(true);
+    const toggleBtn = screen.getByTestId('hero-video-toggle');
+    expect(toggleBtn.getAttribute('aria-pressed')).toBe('false');
   });
 
   it('strictly filters RoomPortalOverlay to active unit roomIds (1+1 excludes guest-study, 2+1 includes it)', () => {

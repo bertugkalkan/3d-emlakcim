@@ -49,6 +49,8 @@ export function AmbientHeroVideo({
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isLive, setIsLive] = useState(false);
   const [isPausedByUser, setIsPausedByUser] = useState(false);
+  const isPausedByUserRef = useRef(false);
+  isPausedByUserRef.current = isPausedByUser;
   const [hasError, setHasError] = useState(false);
   const [useMobileTier, setUseMobileTier] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;
@@ -113,7 +115,7 @@ export function AmbientHeroVideo({
       if (!node) return;
       if (document.hidden) {
         node.pause();
-      } else if (!isPausedByUser) {
+      } else if (!isPausedByUserRef.current) {
         void node.play().catch(() => {
           // Ignore autoplay restriction silently
         });
@@ -143,7 +145,7 @@ export function AmbientHeroVideo({
       }
       onVideoReadyChange(false);
     };
-  }, [shouldMountVideo, isPausedByUser, onVideoReadyChange]);
+  }, [shouldMountVideo, onVideoReadyChange]);
 
   const handleTogglePlay = useCallback(() => {
     const el = videoRef.current;
@@ -205,10 +207,12 @@ export function AmbientHeroVideo({
         style={{
           width: `${mediaRect.width}px`,
           height: `${mediaRect.height}px`,
+          maxWidth: 'none',
+          maxHeight: 'none',
           transform: `translate3d(${mediaRect.left}px, ${mediaRect.top}px, 0)`,
           opacity: isLive ? 1 : 0,
         }}
-        className="pointer-events-none absolute top-0 left-0 z-0 object-fill transition-opacity duration-500 ease-out"
+        className="pointer-events-none absolute top-0 left-0 z-0 max-w-none object-fill transition-opacity duration-500 ease-out"
       >
         <source src={webmSrc} type="video/webm" />
         <source src={mp4Src} type="video/mp4" />

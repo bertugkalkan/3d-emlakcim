@@ -1854,6 +1854,74 @@ async function runRetinaAndReducedMotionSuite(browser) {
     `href=${retinaTowerImg.href} (${retinaTowerImg.naturalWidth}x${retinaTowerImg.naturalHeight})`,
   );
 
+  // Live Ambient Bosphorus Water Video Hero alignment (<= 0.5px vs SVG <image>) & WCAG 2.2.2 Pause/Play toggle
+  const ambientVideoLoc = retinaPage.locator('[data-testid="ambient-hero-video"]');
+  const heroToggleLoc = retinaPage.locator('[data-testid="hero-video-toggle"]');
+  await ambientVideoLoc.waitFor({ state: 'attached', timeout: 8000 });
+  await heroToggleLoc.waitFor({ state: 'visible', timeout: 8000 });
+
+  const videoSyncMetrics = await retinaPage.evaluate(() => {
+    const vid = document.querySelector('[data-testid="ambient-hero-video"]');
+    const svgImg = document.querySelector('[data-testid="svg-stage-tower"] image');
+    if (!vid || !svgImg) return null;
+    const vr = vid.getBoundingClientRect();
+    const ir = svgImg.getBoundingClientRect();
+    const dx = Math.abs(vr.left - ir.left);
+    const dy = Math.abs(vr.top - ir.top);
+    const dw = Math.abs(vr.width - ir.width);
+    const dh = Math.abs(vr.height - ir.height);
+    return {
+      maxDeltaPx: Math.max(dx, dy, dw, dh),
+      dx,
+      dy,
+      dw,
+      dh,
+      readyState: vid.readyState,
+      currentSrc: vid.currentSrc,
+      videoWidth: vid.videoWidth,
+      videoHeight: vid.videoHeight,
+    };
+  });
+  record(
+    'Ambient Hero Video (1440x900): <video> aligns <= 0.5px with SVG <image> and decodes cleanly',
+    Boolean(
+      videoSyncMetrics &&
+        videoSyncMetrics.maxDeltaPx <= 0.5 &&
+        videoSyncMetrics.readyState >= 2 &&
+        videoSyncMetrics.videoWidth >= 1280,
+    ),
+    videoSyncMetrics
+      ? `maxDelta=${videoSyncMetrics.maxDeltaPx.toFixed(3)}px, readyState=${videoSyncMetrics.readyState}, ${videoSyncMetrics.videoWidth}x${videoSyncMetrics.videoHeight}, src=${videoSyncMetrics.currentSrc}`
+      : 'video or svg image missing',
+  );
+
+  await heroToggleLoc.click();
+  const pausedState = await retinaPage.evaluate(() => {
+    const vid = document.querySelector('[data-testid="ambient-hero-video"]');
+    const btn = document.querySelector('[data-testid="hero-video-toggle"]');
+    return {
+      paused: Boolean(vid && vid.paused),
+      ariaPressed: btn?.getAttribute('aria-pressed'),
+    };
+  });
+  await heroToggleLoc.click();
+  const resumedState = await retinaPage.evaluate(() => {
+    const vid = document.querySelector('[data-testid="ambient-hero-video"]');
+    const btn = document.querySelector('[data-testid="hero-video-toggle"]');
+    return {
+      paused: Boolean(vid && vid.paused),
+      ariaPressed: btn?.getAttribute('aria-pressed'),
+    };
+  });
+  record(
+    'Ambient Hero Video WCAG 2.2.2 Pause/Play toggle (hero-video-toggle) pauses and resumes cleanly',
+    pausedState.paused === true &&
+      pausedState.ariaPressed === 'true' &&
+      resumedState.paused === false &&
+      resumedState.ariaPressed === 'false',
+    `afterPause=${JSON.stringify(pausedState)}, afterResume=${JSON.stringify(resumedState)}`,
+  );
+
   await retinaPage.locator('[data-testid="floor-hotspot-floor-04"]').click();
   await retinaPage.locator('[data-testid="svg-stage-floor-floor-04"]').waitFor({ state: 'visible' });
   await waitForMotionSettled(retinaPage, 460);

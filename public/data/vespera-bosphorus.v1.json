@@ -41,7 +41,7 @@
       }
     },
     "ambientVideo": {
-      "enabled": false,
+      "enabled": true,
       "desktop": {
         "webm": "/assets/tower/tower-hero-1080p.webm",
         "mp4": "/assets/tower/tower-hero-1080p.mp4"
@@ -54,7 +54,7 @@
       "posterW960": "/assets/tower/tower-hero-960w.webp",
       "durationSec": 8,
       "aspectRatio": "16:9",
-      "upperFacadeMaskY": 640
+      "upperFacadeMaskY": 798
     },
     "preserveAspectRatio": "xMidYMid slice",
     "safeZoneXRange": [
