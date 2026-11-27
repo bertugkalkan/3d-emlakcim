@@ -1,0 +1,645 @@
+{
+  "timestamp": "2026-11-27T14:07:34.489Z",
+  "baseUrl": "http://127.0.0.1:5173/",
+  "totalChecks": 63,
+  "passedChecks": 63,
+  "failedChecks": 0,
+  "results": [
+    {
+      "name": "Laptop 1366x768 Step 1: Navbar <= 56px + 4 nav-links + EditorialPlaque + FloorSelectorCard + leader with 0 px AABB overlap against 7 floors",
+      "passed": true,
+      "details": "headerH=56, docScrollH=768, all7=true, nav=true, plaquePolys=[], cardPolys=[], plaqueVsCard=false"
+    },
+    {
+      "name": "Axe WCAG Audit (laptop1366_step1_tower)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Laptop 1366x768 Step 3: APARTMENT_3D fits <= 768px & all 4 rooms unobstructed",
+      "passed": true,
+      "details": "docScrollH=768, rooms=4, all4Ok=true, blocked=none"
+    },
+    {
+      "name": "Laptop 1366x768 Step 4: ROOM_VIEW fits <= 768px with zero overlap between frameless caption & floating RoomStyleToolbar",
+      "passed": true,
+      "details": "docScrollH=768, overlaps=false, card={\"left\":24,\"right\":484,\"top\":601,\"bottom\":756}, toolbar={\"left\":1009,\"right\":1342,\"top\":702,\"bottom\":756}"
+    },
+    {
+      "name": "Full HD 1920x1080 Step 1: Navbar <= 56px + 4 nav-links + EditorialPlaque + FloorSelectorCard + leader with 0 px AABB overlap against 7 floors",
+      "passed": true,
+      "details": "headerH=56, docScrollH=1080, nav=true, plaquePolys=[], cardPolys=[], plaqueVsCard=false"
+    },
+    {
+      "name": "Desktop Step 1: tower-hero <image> loaded (naturalWidth >= 800)",
+      "passed": true,
+      "details": "/assets/tower/tower-hero-1920w.avif (1920x1072, rendered 1600x900)"
+    },
+    {
+      "name": "Desktop 1440x900 Step 1: Navbar <= 56px + 4 nav-links + 7/7 floors unobstructed + EditorialPlaque & FloorSelectorCard 0 px AABB overlap",
+      "passed": true,
+      "details": "headerH=56, 7/7 unobstructed, plaque={\"left\":20,\"right\":324,\"top\":572,\"bottom\":880,\"width\":304,\"height\":308}, card={\"left\":1124,\"right\":1416,\"top\":273,\"bottom\":627,\"width\":292,\"height\":354}"
+    },
+    {
+      "name": "Desktop Step 1: floor-01/07 monotonic Y, bi-directional hover/slider <-> TowerFloorSelectorCard & elevation leader sync",
+      "passed": true,
+      "details": "f01.y=514, f07.y=98, hover01=true, hover07=true, slider04=true, docScrollH=900"
+    },
+    {
+      "name": "Axe WCAG Audit (desktop_step1_tower)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Axe WCAG Audit (desktop_project_dossier_modal)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Desktop V3-M5 ProjectDossierModal: nav-link-architecture -> location -> viewing form submit -> confirmation -> Escape close",
+      "passed": true,
+      "details": "arch=true, loc=true, viewing=true, confirmed=true, escClosed=true"
+    },
+    {
+      "name": "Desktop Step 2: CTA enters FLOOR_PLATE (floor-typical loaded, contextual Back=\"Kuleye Dön\")",
+      "passed": true,
+      "details": "/assets/floors/floor-typical-1920w.avif (1376x768), back=\"←\nKuleye Dön\""
+    },
+    {
+      "name": "Desktop Step 2: 4 unit polygons (1+1, 2+1, 3+1) inside image bounds & clickable",
+      "passed": true,
+      "details": "count=4, inBounds=true, typologies=true, blockedCenter=none"
+    },
+    {
+      "name": "Desktop Step 2: Zoom Controls (+ / − / Sıfırla) shrink & restore SVG viewBox cleanly",
+      "passed": true,
+      "details": "initW=1410, +1W=1007.1, +2W=783.3, resetW=1410"
+    },
+    {
+      "name": "Axe WCAG Audit (desktop_step2_floor)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Desktop Step 3: Apartment 3D isometric <image> loaded & contextual Back=\"Kat Planına Dön\"",
+      "passed": true,
+      "details": "/assets/units/unit-2plus1-iso-1920w.avif (1376x768), back=\"←\nKat Planına Dön\""
+    },
+    {
+      "name": "Desktop Step 3: All 4 room polygons clickable & inside image bounds",
+      "passed": true,
+      "details": "rooms=[living-bosphorus, kitchen-dining, guest-study, master-suite]"
+    },
+    {
+      "name": "Desktop Step 3: Zoom Controls (+ / − / Sıfırla) shrink & restore SVG viewBox cleanly",
+      "passed": true,
+      "details": "initW=1260, +1W=900, +2W=700, resetW=1260"
+    },
+    {
+      "name": "Desktop Step 3: ContextInfoCard collapse/expand toggle works cleanly",
+      "passed": true,
+      "details": "expandedH=247, collapsedH=102, restoredH=247"
+    },
+    {
+      "name": "Axe WCAG Audit (desktop_step3_apartment)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Desktop Step 4: Modern Lüks (Furnished) loaded & contextual Back=\"Daire Planına Dön\"",
+      "passed": true,
+      "details": "src=http://127.0.0.1:5173/assets/rooms/living-bosphorus-modern-luxury-1920w.avif (1920x1072), back=\"←\nDaire Planına Dön\", sha256=414f0ab4bfc0b7..."
+    },
+    {
+      "name": "Desktop Step 4: Frameless caption & floating RoomStyleToolbar fit inside 900px viewport with 0 overlap",
+      "passed": true,
+      "details": "vh=900, docScrollH=900, overlaps=false, card={\"left\":24,\"right\":484,\"top\":733,\"bottom\":888}, toolbar={\"left\":1083,\"right\":1416,\"top\":834,\"bottom\":888}"
+    },
+    {
+      "name": "Desktop Step 4: Frameless caption on-demand Residence Specs toggle opens & closes cleanly",
+      "passed": true,
+      "details": "price=\"₺72.500.000\""
+    },
+    {
+      "name": "Desktop Step 4: room-fit-toggle-btn toggles object-cover <-> object-contain cleanly",
+      "passed": true,
+      "details": "before=object-cover(false), after=object-contain(true), restored=object-cover"
+    },
+    {
+      "name": "Desktop Step 4: living-bosphorus 4 real renders (Modern Lüks, Minimalist, Japandi, Boş) have 4 distinct currentSrc, 4 distinct SHA-256 & 0 pending badges",
+      "passed": true,
+      "details": "uniqueSrcs=4, uniqueHashes=4, japandiSrc=http://127.0.0.1:5173/assets/rooms/living-bosphorus-japandi-1920w.avif (1376x768), pendingBanner=false, pendingDot=0"
+    },
+    {
+      "name": "Desktop Step 4 (#24 Phase B): kitchen-dining Minimalist & Japandi load real renders with 0 HTTP 404 & 0 pending banners",
+      "passed": true,
+      "details": "min=http://127.0.0.1:5173/assets/rooms/kitchen-dining-minimalist-1920w.avif (1376x768), jap=http://127.0.0.1:5173/assets/rooms/kitchen-dining-japandi-1920w.avif (1376x768), httpErrors=0"
+    },
+    {
+      "name": "Desktop Step 4: Pending room style (master-suite Modern Lüks) emits 0 HTTP 404s & shows role=\"status\" banner",
+      "passed": true,
+      "details": "role=status, newHttpErrors=0"
+    },
+    {
+      "name": "Desktop Step 4: Spatial Doorway Portals (Living -> Kitchen -> Master -> Living -> Kitchen -> Living) >= 44px targets & <= 2 DOM <img> slots",
+      "passed": true,
+      "details": "portals=3, kitchenSrc=http://127.0.0.1:5173/assets/rooms/kitchen-dining-modern-luxury-1920w.avif, imgSlots=1, returnedLiving=true"
+    },
+    {
+      "name": "Axe WCAG Audit (desktop_step4_room)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Desktop Step 4 Typology Guard: 1+1 unit hides guest-study portal (0) while showing kitchen & master portals",
+      "passed": true,
+      "details": "studyCount=0, kitchen=true, master=true"
+    },
+    {
+      "name": "Desktop InventoryDrawer: Initial 26/26 units & Filters (2+1 + Satılık) accurately narrow results",
+      "passed": true,
+      "details": "before=\"26 / 26 daire\", after=\"7 / 26 daire\", visibleCards=7"
+    },
+    {
+      "name": "Axe WCAG Audit (desktop_inventory_drawer)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Desktop Direct-Jump: Clicking filtered unit jumps directly to APARTMENT_3D",
+      "passed": true,
+      "details": "jumpedUnitId=unit-0202, url=http://127.0.0.1:5173/?floor=floor-02&unit=unit-0202"
+    },
+    {
+      "name": "Desktop Hierarchical Back (nav-back-btn): APARTMENT_3D -> FLOOR_PLATE -> TOWER",
+      "passed": true,
+      "details": "intermediate=svg-stage-floor-floor-02, final=svg-stage-tower"
+    },
+    {
+      "name": "Desktop Browser page.goBack() after Direct-Jump (APARTMENT_3D -> FLOOR_PLATE -> TOWER)",
+      "passed": true,
+      "details": "goBack#1=svg-stage-floor-floor-04, goBack#2=svg-stage-tower"
+    },
+    {
+      "name": "Desktop Browser page.goBack() after normal drill-down (APARTMENT_3D -> FLOOR_PLATE -> TOWER)",
+      "passed": true,
+      "details": "goBack#1=svg-stage-floor-floor-04, goBack#2=svg-stage-tower"
+    },
+    {
+      "name": "Desktop Utility Popover Preferences: TR↔EN, TRY↔USD↔EUR (with indicative FX note), m²↔sq ft",
+      "passed": true,
+      "details": "TRY=\"₺72.500.000\", USD=\"$2,066,250\", EUR=\"€1,921,250\", invBtnEN=\"INVENTORY\n·\n17\", pill=\"EN · € · ft²\""
+    },
+    {
+      "name": "Desktop Keyboard-Only Flow (Enter/Space 4-step drill-down + Drawer focus trap & Escape restore)",
+      "passed": true,
+      "details": "focusInsideDrawer=true, focusRestored=true"
+    },
+    {
+      "name": "Tablet 768x1024 Step 1: Zero horizontal overflow & 7/7 floors visible",
+      "passed": true,
+      "details": "scrollW=768/768, all7Ok=true"
+    },
+    {
+      "name": "Tablet 768x1024 Step 3: Zero horizontal overflow & all 4 rooms unobstructed",
+      "passed": true,
+      "details": "scrollW=768/768, all4RoomsOk=true"
+    },
+    {
+      "name": "Axe WCAG Audit (tablet768_step3_apartment)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Mobile Overflow Check (TOWER)",
+      "passed": true,
+      "details": "scrollWidth=390, innerWidth=390 (target <= 390), offenders=[{\"tag\":\"image\",\"testId\":null,\"right\":513,\"width\":637,\"text\":\"\"}]"
+    },
+    {
+      "name": "Mobile TOWER: Hero >= 400px, tower-editorial-plaque-mobile visible above TowerFloorSelectorCard, all controls >= 44px",
+      "passed": true,
+      "details": "stageH=405px, plaqueMobile=true(top=461), cardTop=567, sliderH=44px, ctaH=44px"
+    },
+    {
+      "name": "Mobile Retina (390x844 @ DPR 3): tower-hero selects w1920 AVIF (not w960)",
+      "passed": true,
+      "details": "href=/assets/tower/tower-hero-1920w.avif (1920x1072)"
+    },
+    {
+      "name": "Desktop vs Mobile Polygon Coordinate Consistency (TOWER)",
+      "passed": true,
+      "details": "maxNormalizedDelta=0.00000 (threshold < 0.015), mobileImg=/assets/tower/tower-hero-1920w.avif"
+    },
+    {
+      "name": "Axe WCAG Audit (mobile_step1_tower)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Mobile Overflow Check (FLOOR_PLATE)",
+      "passed": true,
+      "details": "scrollWidth=390, innerWidth=390 (target <= 390), offenders=[{\"tag\":\"image\",\"testId\":null,\"right\":416,\"width\":443,\"text\":\"\"},{\"tag\":\"BUTTON\",\"testId\":\"mobile-unit-unit-0404\",\"right\":400,\"width\":91,\"text\":\"404 · 3+1\"}]"
+    },
+    {
+      "name": "Mobile FLOOR_PLATE: Stage >= 280px, QuickStrip directly below stage (above Card), >= 44x44px targets",
+      "passed": true,
+      "details": "stageH=405px, stripTop=461, cardTop=542, btns=4, undersized=0"
+    },
+    {
+      "name": "Desktop vs Mobile Polygon Coordinate Consistency (FLOOR_PLATE)",
+      "passed": true,
+      "details": "maxNormalizedDelta=0.00000 (threshold < 0.015)"
+    },
+    {
+      "name": "Mobile Overflow Check (APARTMENT_3D)",
+      "passed": true,
+      "details": "scrollWidth=390, innerWidth=390 (target <= 390), offenders=[{\"tag\":\"image\",\"testId\":null,\"right\":443,\"width\":495,\"text\":\"\"},{\"tag\":\"BUTTON\",\"testId\":\"mobile-room-guest-study\",\"right\":551,\"width\":196,\"text\":\"Çalışma & Misafir Odası22 m²\"},{\"tag\":\"SPAN\",\"testId\":null,\"right\":498,\"width\":130,\"text\":\"Çalışma & Misafir Odası\"},{\"tag\":\"SPAN\",\"testId\":null,\"right\":538,\"width\":32,\"text\":\"22 m²\"},{\"tag\":\"BUTTON\",\"testId\":\"mobile-room-master-suite\",\"right\":699,\"width\":140,\"text\":\"Ebeveyn Süiti34 m²\"},{\"tag\":\"SPAN\",\"testId\":null,\"right\":646,\"width\":74,\"text\":\"Ebeveyn Süiti\"}]"
+    },
+    {
+      "name": "Mobile APARTMENT_3D: Stage >= 280px, QuickStrip directly below stage (above Card), >= 44x44px targets",
+      "passed": true,
+      "details": "stageH=405px, stripTop=461, cardTop=542, btns=4, undersized=0"
+    },
+    {
+      "name": "Mobile Overflow Check (ROOM_VIEW)",
+      "passed": true,
+      "details": "scrollWidth=390, innerWidth=390 (target <= 390)"
+    },
+    {
+      "name": "Mobile Step 4: ROOM_VIEW loaded (complete && naturalWidth >= 800, Retina w1920 AVIF)",
+      "passed": true,
+      "details": "src=http://127.0.0.1:5173/assets/rooms/living-bosphorus-modern-luxury-1920w.avif (1920x1072)"
+    },
+    {
+      "name": "Mobile Step 4: RoomStyleToolbar touch targets >= 44x44px",
+      "passed": true,
+      "details": "count=4, undersized=none"
+    },
+    {
+      "name": "Mobile Step 4: Spatial Doorway Portals clamped inside 390px viewport & >= 44x44px targets",
+      "passed": true,
+      "details": "portals=[{\"testId\":\"room-portal-living-to-kitchen\",\"left\":23,\"right\":161,\"width\":139,\"height\":44},{\"testId\":\"room-portal-living-to-study\",\"left\":17,\"right\":167,\"width\":150,\"height\":44},{\"testId\":\"room-portal-living-to-master\",\"left\":200,\"right\":349,\"width\":149,\"height\":44}]"
+    },
+    {
+      "name": "Axe WCAG Audit (mobile_step4_room)",
+      "passed": true,
+      "details": "critical=0, serious=0, moderate=0, minor=0"
+    },
+    {
+      "name": "Desktop Retina (1440x900 @ DPR 2): tower-hero loads 2560w AVIF",
+      "passed": true,
+      "details": "href=/assets/tower/tower-hero-2560w.avif (2560x1429)"
+    },
+    {
+      "name": "Desktop Retina (1440x900 @ DPR 2): living-bosphorus Modern Lüks loads 2560w AVIF",
+      "passed": true,
+      "details": "src=http://127.0.0.1:5173/assets/rooms/living-bosphorus-modern-luxury-2560w.avif (2560x1429)"
+    },
+    {
+      "name": "Reduced Motion (prefers-reduced-motion: reduce): 0 video bytes/DOM nodes & smooth 4-step + portal + Back unwind",
+      "passed": true,
+      "details": "videoRequests=0, videoDomCount=0"
+    },
+    {
+      "name": "Zero console.error across entire run",
+      "passed": true,
+      "details": "0 errors"
+    },
+    {
+      "name": "Zero pageerror across entire run",
+      "passed": true,
+      "details": "0 errors"
+    },
+    {
+      "name": "Zero HTTP 4xx/5xx across entire run",
+      "passed": true,
+      "details": "0 errors"
+    },
+    {
+      "name": "Zero unexpected failed network requests across entire run",
+      "passed": true,
+      "details": "0 unexpected failures (8 React StrictMode dev AbortController cancels on manifest fetch)"
+    }
+  ],
+  "telemetry": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "httpErrors": [],
+    "requestFailed": [
+      {
+        "context": "laptop1366",
+        "url": "http://127.0.0.1:5173/data/vespera-bosphorus.v1.json",
+        "errorText": "net::ERR_ABORTED"
+      },
+      {
+        "context": "fullhd1920",
+        "url": "http://127.0.0.1:5173/data/vespera-bosphorus.v1.json",
+        "errorText": "net::ERR_ABORTED"
+      },
+      {
+        "context": "desktop",
+        "url": "http://127.0.0.1:5173/data/vespera-bosphorus.v1.json",
+        "errorText": "net::ERR_ABORTED"
+      },
+      {
+        "context": "desktop",
+        "url": "http://127.0.0.1:5173/data/vespera-bosphorus.v1.json",
+        "errorText": "net::ERR_ABORTED"
+      },
+      {
+        "context": "tablet768",
+        "url": "http://127.0.0.1:5173/data/vespera-bosphorus.v1.json",
+        "errorText": "net::ERR_ABORTED"
+      },
+      {
+        "context": "mobile",
+        "url": "http://127.0.0.1:5173/data/vespera-bosphorus.v1.json",
+        "errorText": "net::ERR_ABORTED"
+      },
+      {
+        "context": "desktopRetina2x",
+        "url": "http://127.0.0.1:5173/data/vespera-bosphorus.v1.json",
+        "errorText": "net::ERR_ABORTED"
+      },
+      {
+        "context": "reducedMotion",
+        "url": "http://127.0.0.1:5173/data/vespera-bosphorus.v1.json",
+        "errorText": "net::ERR_ABORTED"
+      }
+    ]
+  },
+  "axeReports": {
+    "laptop1366_step1_tower": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "desktop_step1_tower": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "desktop_project_dossier_modal": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "desktop_step2_floor": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "desktop_step3_apartment": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "desktop_step4_room": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "desktop_inventory_drawer": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "tablet768_step3_apartment": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "mobile_step1_tower": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    },
+    "mobile_step4_room": {
+      "total": 0,
+      "criticalCount": 0,
+      "seriousCount": 0,
+      "moderateCount": 0,
+      "minorCount": 0,
+      "violations": []
+    }
+  },
+  "chromeOverlapMetrics": {
+    "laptop1366": {
+      "label": "laptop1366",
+      "allNavVisible": true,
+      "navLinks": [
+        {
+          "id": "nav-link-tower",
+          "visible": true,
+          "width": 59,
+          "height": 44
+        },
+        {
+          "id": "nav-link-floors",
+          "visible": true,
+          "width": 117,
+          "height": 44
+        },
+        {
+          "id": "nav-link-architecture",
+          "visible": true,
+          "width": 73,
+          "height": 44
+        },
+        {
+          "id": "nav-link-location",
+          "visible": true,
+          "width": 75,
+          "height": 44
+        }
+      ],
+      "plaqueVisible": true,
+      "cardVisible": true,
+      "hasLeader": true,
+      "cardPolyOverlaps": [],
+      "plaquePolyOverlaps": [],
+      "plaqueCardOverlap": {
+        "overlaps": false,
+        "area": 0,
+        "dx": 0,
+        "dy": 73
+      },
+      "plaqueRect": {
+        "left": 20,
+        "right": 324,
+        "top": 488,
+        "bottom": 748,
+        "width": 304,
+        "height": 260
+      },
+      "cardRect": {
+        "left": 1050,
+        "right": 1342,
+        "top": 207,
+        "bottom": 561,
+        "width": 292,
+        "height": 354
+      },
+      "ok": true
+    },
+    "desktop1440": {
+      "label": "desktop1440",
+      "allNavVisible": true,
+      "navLinks": [
+        {
+          "id": "nav-link-tower",
+          "visible": true,
+          "width": 59,
+          "height": 44
+        },
+        {
+          "id": "nav-link-floors",
+          "visible": true,
+          "width": 117,
+          "height": 44
+        },
+        {
+          "id": "nav-link-architecture",
+          "visible": true,
+          "width": 73,
+          "height": 44
+        },
+        {
+          "id": "nav-link-location",
+          "visible": true,
+          "width": 75,
+          "height": 44
+        }
+      ],
+      "plaqueVisible": true,
+      "cardVisible": true,
+      "hasLeader": true,
+      "cardPolyOverlaps": [],
+      "plaquePolyOverlaps": [],
+      "plaqueCardOverlap": {
+        "overlaps": false,
+        "area": 0,
+        "dx": 0,
+        "dy": 55.2
+      },
+      "plaqueRect": {
+        "left": 20,
+        "right": 324,
+        "top": 572,
+        "bottom": 880,
+        "width": 304,
+        "height": 308
+      },
+      "cardRect": {
+        "left": 1124,
+        "right": 1416,
+        "top": 273,
+        "bottom": 627,
+        "width": 292,
+        "height": 354
+      },
+      "ok": true
+    },
+    "fullhd1920": {
+      "label": "fullhd1920",
+      "allNavVisible": true,
+      "navLinks": [
+        {
+          "id": "nav-link-tower",
+          "visible": true,
+          "width": 59,
+          "height": 44
+        },
+        {
+          "id": "nav-link-floors",
+          "visible": true,
+          "width": 117,
+          "height": 44
+        },
+        {
+          "id": "nav-link-architecture",
+          "visible": true,
+          "width": 73,
+          "height": 44
+        },
+        {
+          "id": "nav-link-location",
+          "visible": true,
+          "width": 75,
+          "height": 44
+        }
+      ],
+      "plaqueVisible": true,
+      "cardVisible": true,
+      "hasLeader": true,
+      "cardPolyOverlaps": [],
+      "plaquePolyOverlaps": [],
+      "plaqueCardOverlap": {
+        "overlaps": false,
+        "area": 0,
+        "dx": 0,
+        "dy": 0
+      },
+      "plaqueRect": {
+        "left": 20,
+        "right": 324,
+        "top": 752,
+        "bottom": 1060,
+        "width": 304,
+        "height": 308
+      },
+      "cardRect": {
+        "left": 1604,
+        "right": 1896,
+        "top": 363,
+        "bottom": 717,
+        "width": 292,
+        "height": 354
+      },
+      "ok": true
+    }
+  },
+  "screenshots": [
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_desktop_1366_tower.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_desktop_1440_tower.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_desktop_1440_dossier.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_desktop_1440_floor.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_desktop_1440_unit.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_desktop_1440_room_living.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_desktop_1440_room_kitchen_portal.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_desktop_inventory_drawer.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_tablet_768_tower.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_tablet_step3_apartment.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_mobile_390_tower.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_mobile_step2_floor.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_mobile_step3_apartment.png",
+    "/home/bertug/Desktop/3d-emlakcim/vault/04 - Günlükler ve Denetim/screenshots/v3_mobile_390_room.png"
+  ]
+}

@@ -1,0 +1,2127 @@
+{
+  "schemaVersion": "1.0",
+  "projectId": "vespera-bosphorus-v2",
+  "slug": "vespera-bosphorus",
+  "buildingType": "tower",
+  "title": {
+    "tr": "Vespera Bosphorus",
+    "en": "Vespera Bosphorus"
+  },
+  "subtitle": {
+    "tr": "Bebek Sırtlarında Boğaz'a Nazır Mimari Koleksiyon",
+    "en": "Architectural Residences Overlooking the Bosphorus"
+  },
+  "location": {
+    "tr": "Beşiktaş · İstanbul",
+    "en": "Beşiktaş · Istanbul"
+  },
+  "coordinateSpace": {
+    "width": 1600,
+    "height": 900
+  },
+  "defaultLocale": "tr",
+  "exteriorStage": {
+    "image": {
+      "w1920": "/assets/tower/tower-hero-1920w.webp",
+      "w960": "/assets/tower/tower-hero-960w.webp",
+      "w2560": "/assets/tower/tower-hero-2560w.webp",
+      "avif": {
+        "w960": "/assets/tower/tower-hero-960w.avif",
+        "w1920": "/assets/tower/tower-hero-1920w.avif",
+        "w2560": "/assets/tower/tower-hero-2560w.avif"
+      },
+      "intrinsicWidth": 2752,
+      "intrinsicHeight": 1536,
+      "width": 1600,
+      "height": 900,
+      "isGenerated": true,
+      "alt": {
+        "tr": "Vespera Bosphorus kule dış cephesi altın saat görünümü",
+        "en": "Vespera Bosphorus tower exterior facade at golden hour"
+      }
+    },
+    "ambientVideo": {
+      "enabled": false,
+      "desktop": {
+        "webm": "/assets/tower/tower-hero-1080p.webm",
+        "mp4": "/assets/tower/tower-hero-1080p.mp4"
+      },
+      "mobile": {
+        "webm": "/assets/tower/tower-hero-720p.webm",
+        "mp4": "/assets/tower/tower-hero-720p.mp4"
+      },
+      "posterW1920": "/assets/tower/tower-hero-1920w.webp",
+      "posterW960": "/assets/tower/tower-hero-960w.webp",
+      "durationSec": 8,
+      "aspectRatio": "16:9",
+      "upperFacadeMaskY": 640
+    },
+    "preserveAspectRatio": "xMidYMid slice",
+    "safeZoneXRange": [
+      410,
+      1190
+    ],
+    "floorHotspots": [
+      {
+        "floorId": "floor-07",
+        "floorNumber": 7,
+        "label": {
+          "tr": "7. Kat · Penthouse",
+          "en": "Floor 7 · Penthouse"
+        },
+        "polygon": [
+          [
+            424,
+            98
+          ],
+          [
+            1176,
+            98
+          ],
+          [
+            1176,
+            152
+          ],
+          [
+            424,
+            152
+          ]
+        ],
+        "safeZoneBadgeAnchor": [
+          800,
+          125
+        ]
+      },
+      {
+        "floorId": "floor-06",
+        "floorNumber": 6,
+        "label": {
+          "tr": "6. Kat · Sky Suite",
+          "en": "Floor 6 · Sky Suite"
+        },
+        "polygon": [
+          [
+            420,
+            164
+          ],
+          [
+            1180,
+            164
+          ],
+          [
+            1180,
+            222
+          ],
+          [
+            420,
+            222
+          ]
+        ],
+        "safeZoneBadgeAnchor": [
+          800,
+          193
+        ]
+      },
+      {
+        "floorId": "floor-05",
+        "floorNumber": 5,
+        "label": {
+          "tr": "5. Kat · Sky Residence",
+          "en": "Floor 5 · Sky Residence"
+        },
+        "polygon": [
+          [
+            420,
+            234
+          ],
+          [
+            1180,
+            234
+          ],
+          [
+            1180,
+            292
+          ],
+          [
+            420,
+            292
+          ]
+        ],
+        "safeZoneBadgeAnchor": [
+          800,
+          263
+        ]
+      },
+      {
+        "floorId": "floor-04",
+        "floorNumber": 4,
+        "label": {
+          "tr": "4. Kat · Boğaz Manzarası",
+          "en": "Floor 4 · Bosphorus View"
+        },
+        "polygon": [
+          [
+            420,
+            304
+          ],
+          [
+            1180,
+            304
+          ],
+          [
+            1180,
+            362
+          ],
+          [
+            420,
+            362
+          ]
+        ],
+        "safeZoneBadgeAnchor": [
+          800,
+          333
+        ]
+      },
+      {
+        "floorId": "floor-03",
+        "floorNumber": 3,
+        "label": {
+          "tr": "3. Kat · Boğaz Manzarası",
+          "en": "Floor 3 · Bosphorus View"
+        },
+        "polygon": [
+          [
+            420,
+            374
+          ],
+          [
+            1180,
+            374
+          ],
+          [
+            1180,
+            432
+          ],
+          [
+            420,
+            432
+          ]
+        ],
+        "safeZoneBadgeAnchor": [
+          800,
+          403
+        ]
+      },
+      {
+        "floorId": "floor-02",
+        "floorNumber": 2,
+        "label": {
+          "tr": "2. Kat · Garden Terrace",
+          "en": "Floor 2 · Garden Terrace"
+        },
+        "polygon": [
+          [
+            420,
+            444
+          ],
+          [
+            1180,
+            444
+          ],
+          [
+            1180,
+            504
+          ],
+          [
+            420,
+            504
+          ]
+        ],
+        "safeZoneBadgeAnchor": [
+          800,
+          474
+        ]
+      },
+      {
+        "floorId": "floor-01",
+        "floorNumber": 1,
+        "label": {
+          "tr": "1. Kat · Garden Terrace",
+          "en": "Floor 1 · Garden Terrace"
+        },
+        "polygon": [
+          [
+            424,
+            514
+          ],
+          [
+            1176,
+            514
+          ],
+          [
+            1176,
+            570
+          ],
+          [
+            424,
+            570
+          ]
+        ],
+        "safeZoneBadgeAnchor": [
+          800,
+          542
+        ]
+      }
+    ]
+  },
+  "floorTemplates": {
+    "typical": {
+      "id": "typical",
+      "name": {
+        "tr": "Tipik Konut Kat Planı (4 Daire)",
+        "en": "Typical Residential Floor Plate (4 Units)"
+      },
+      "image": {
+        "w1920": "/assets/floors/floor-typical-1920w.webp",
+        "w960": "/assets/floors/floor-typical-960w.webp",
+        "avif": {
+          "w960": "/assets/floors/floor-typical-960w.avif",
+          "w1920": "/assets/floors/floor-typical-1920w.avif"
+        },
+        "intrinsicWidth": 1376,
+        "intrinsicHeight": 768,
+        "width": 1600,
+        "height": 900,
+        "isGenerated": true,
+        "alt": {
+          "tr": "Tipik kat izometrik mimari kesit planı",
+          "en": "Typical floor isometric architectural cutaway"
+        }
+      },
+      "preserveAspectRatio": "xMidYMid meet",
+      "unitSlots": [
+        {
+          "slotId": "slot-nw",
+          "unitTypeKey": "1+1",
+          "polygon": [
+            [
+              190,
+              155
+            ],
+            [
+              610,
+              155
+            ],
+            [
+              610,
+              415
+            ],
+            [
+              195,
+              415
+            ],
+            [
+              175,
+              225
+            ]
+          ],
+          "labelAnchor": [
+            395,
+            290
+          ]
+        },
+        {
+          "slotId": "slot-ne",
+          "unitTypeKey": "2+1",
+          "polygon": [
+            [
+              980,
+              155
+            ],
+            [
+              1345,
+              155
+            ],
+            [
+              1430,
+              245
+            ],
+            [
+              1430,
+              415
+            ],
+            [
+              980,
+              415
+            ]
+          ],
+          "labelAnchor": [
+            1200,
+            290
+          ]
+        },
+        {
+          "slotId": "slot-sw",
+          "unitTypeKey": "2+1",
+          "polygon": [
+            [
+              185,
+              435
+            ],
+            [
+              520,
+              435
+            ],
+            [
+              555,
+              485
+            ],
+            [
+              805,
+              485
+            ],
+            [
+              805,
+              765
+            ],
+            [
+              290,
+              765
+            ],
+            [
+              130,
+              660
+            ]
+          ],
+          "labelAnchor": [
+            480,
+            610
+          ]
+        },
+        {
+          "slotId": "slot-se",
+          "unitTypeKey": "3+1",
+          "polygon": [
+            [
+              805,
+              485
+            ],
+            [
+              1055,
+              485
+            ],
+            [
+              1095,
+              435
+            ],
+            [
+              1435,
+              435
+            ],
+            [
+              1485,
+              680
+            ],
+            [
+              1430,
+              765
+            ],
+            [
+              805,
+              765
+            ]
+          ],
+          "labelAnchor": [
+            1150,
+            610
+          ]
+        }
+      ]
+    },
+    "penthouse": {
+      "id": "penthouse",
+      "name": {
+        "tr": "Penthouse Kat Planı (2 Panoramik Daire)",
+        "en": "Penthouse Floor Plate (2 Panoramic Residences)"
+      },
+      "image": {
+        "w1920": "/assets/floors/floor-penthouse-1920w.webp",
+        "w960": "/assets/floors/floor-penthouse-960w.webp",
+        "avif": {
+          "w960": "/assets/floors/floor-penthouse-960w.avif",
+          "w1920": "/assets/floors/floor-penthouse-1920w.avif"
+        },
+        "intrinsicWidth": 1376,
+        "intrinsicHeight": 768,
+        "width": 1600,
+        "height": 900,
+        "isGenerated": true,
+        "alt": {
+          "tr": "Penthouse katı izometrik mimari kesit planı",
+          "en": "Penthouse floor isometric architectural cutaway"
+        }
+      },
+      "preserveAspectRatio": "xMidYMid meet",
+      "unitSlots": [
+        {
+          "slotId": "slot-west-ph",
+          "unitTypeKey": "penthouse",
+          "polygon": [
+            [
+              175,
+              175
+            ],
+            [
+              745,
+              175
+            ],
+            [
+              745,
+              425
+            ],
+            [
+              800,
+              425
+            ],
+            [
+              800,
+              790
+            ],
+            [
+              135,
+              790
+            ]
+          ],
+          "labelAnchor": [
+            455,
+            510
+          ]
+        },
+        {
+          "slotId": "slot-east-ph",
+          "unitTypeKey": "penthouse",
+          "polygon": [
+            [
+              855,
+              175
+            ],
+            [
+              1425,
+              175
+            ],
+            [
+              1465,
+              790
+            ],
+            [
+              800,
+              790
+            ],
+            [
+              800,
+              425
+            ],
+            [
+              855,
+              425
+            ]
+          ],
+          "labelAnchor": [
+            1145,
+            510
+          ]
+        }
+      ]
+    }
+  },
+  "floors": [
+    {
+      "id": "floor-01",
+      "number": 1,
+      "label": {
+        "tr": "1. Kat",
+        "en": "Floor 1"
+      },
+      "collection": {
+        "tr": "Garden Terrace",
+        "en": "Garden Terrace"
+      },
+      "templateId": "typical"
+    },
+    {
+      "id": "floor-02",
+      "number": 2,
+      "label": {
+        "tr": "2. Kat",
+        "en": "Floor 2"
+      },
+      "collection": {
+        "tr": "Garden Terrace",
+        "en": "Garden Terrace"
+      },
+      "templateId": "typical"
+    },
+    {
+      "id": "floor-03",
+      "number": 3,
+      "label": {
+        "tr": "3. Kat",
+        "en": "Floor 3"
+      },
+      "collection": {
+        "tr": "Boğaz Manzarası",
+        "en": "Bosphorus View"
+      },
+      "templateId": "typical"
+    },
+    {
+      "id": "floor-04",
+      "number": 4,
+      "label": {
+        "tr": "4. Kat",
+        "en": "Floor 4"
+      },
+      "collection": {
+        "tr": "Boğaz Manzarası",
+        "en": "Bosphorus View"
+      },
+      "templateId": "typical"
+    },
+    {
+      "id": "floor-05",
+      "number": 5,
+      "label": {
+        "tr": "5. Kat",
+        "en": "Floor 5"
+      },
+      "collection": {
+        "tr": "Sky Residence",
+        "en": "Sky Residence"
+      },
+      "templateId": "typical"
+    },
+    {
+      "id": "floor-06",
+      "number": 6,
+      "label": {
+        "tr": "6. Kat",
+        "en": "Floor 6"
+      },
+      "collection": {
+        "tr": "Sky Suite",
+        "en": "Sky Suite"
+      },
+      "templateId": "typical"
+    },
+    {
+      "id": "floor-07",
+      "number": 7,
+      "label": {
+        "tr": "7. Kat",
+        "en": "Floor 7"
+      },
+      "collection": {
+        "tr": "Penthouse",
+        "en": "Penthouse"
+      },
+      "templateId": "penthouse"
+    }
+  ],
+  "unitTemplates": {
+    "unit-1plus1-iso": {
+      "id": "unit-1plus1-iso",
+      "typology": "1+1",
+      "name": {
+        "tr": "1+1 Boğaz Süiti",
+        "en": "1+1 Bosphorus Suite"
+      },
+      "image": {
+        "w1920": "/assets/units/unit-1plus1-iso-1920w.webp",
+        "w960": "/assets/units/unit-1plus1-iso-960w.webp",
+        "avif": {
+          "w960": "/assets/units/unit-1plus1-iso-960w.avif",
+          "w1920": "/assets/units/unit-1plus1-iso-1920w.avif"
+        },
+        "intrinsicWidth": 1376,
+        "intrinsicHeight": 768,
+        "width": 1600,
+        "height": 900,
+        "isGenerated": true,
+        "alt": {
+          "tr": "1+1 daire 3D izometrik kesit planı",
+          "en": "1+1 residence 3D isometric cutaway"
+        }
+      },
+      "preserveAspectRatio": "xMidYMid meet",
+      "roomHotspots": [
+        {
+          "roomId": "living-bosphorus",
+          "label": {
+            "tr": "Boğaz Salonu",
+            "en": "Bosphorus Living Room"
+          },
+          "areaSqm": 38,
+          "polygon": [
+            [
+              250,
+              430
+            ],
+            [
+              520,
+              250
+            ],
+            [
+              820,
+              420
+            ],
+            [
+              630,
+              660
+            ],
+            [
+              540,
+              790
+            ],
+            [
+              170,
+              580
+            ]
+          ],
+          "pinAnchor": [
+            470,
+            500
+          ]
+        },
+        {
+          "roomId": "kitchen-dining",
+          "label": {
+            "tr": "Şef Mutfağı & Yemek",
+            "en": "Kitchen & Dining"
+          },
+          "areaSqm": 18,
+          "polygon": [
+            [
+              530,
+              240
+            ],
+            [
+              760,
+              70
+            ],
+            [
+              1120,
+              230
+            ],
+            [
+              920,
+              430
+            ],
+            [
+              820,
+              420
+            ]
+          ],
+          "pinAnchor": [
+            780,
+            290
+          ]
+        },
+        {
+          "roomId": "master-suite",
+          "label": {
+            "tr": "Ebeveyn Süiti",
+            "en": "Master Suite"
+          },
+          "areaSqm": 26,
+          "polygon": [
+            [
+              870,
+              560
+            ],
+            [
+              1110,
+              360
+            ],
+            [
+              1210,
+              200
+            ],
+            [
+              1470,
+              350
+            ],
+            [
+              1470,
+              580
+            ],
+            [
+              1100,
+              820
+            ]
+          ],
+          "pinAnchor": [
+            1180,
+            560
+          ]
+        }
+      ]
+    },
+    "unit-2plus1-iso": {
+      "id": "unit-2plus1-iso",
+      "typology": "2+1",
+      "name": {
+        "tr": "2+1 Köşe Rezidans",
+        "en": "2+1 Corner Residence"
+      },
+      "image": {
+        "w1920": "/assets/units/unit-2plus1-iso-1920w.webp",
+        "w960": "/assets/units/unit-2plus1-iso-960w.webp",
+        "avif": {
+          "w960": "/assets/units/unit-2plus1-iso-960w.avif",
+          "w1920": "/assets/units/unit-2plus1-iso-1920w.avif"
+        },
+        "intrinsicWidth": 1376,
+        "intrinsicHeight": 768,
+        "width": 1600,
+        "height": 900,
+        "isGenerated": true,
+        "alt": {
+          "tr": "2+1 daire 3D izometrik kesit planı",
+          "en": "2+1 residence 3D isometric cutaway"
+        }
+      },
+      "preserveAspectRatio": "xMidYMid meet",
+      "roomHotspots": [
+        {
+          "roomId": "living-bosphorus",
+          "label": {
+            "tr": "Boğaz Salonu",
+            "en": "Bosphorus Living Room"
+          },
+          "areaSqm": 52,
+          "polygon": [
+            [
+              210,
+              560
+            ],
+            [
+              310,
+              370
+            ],
+            [
+              540,
+              260
+            ],
+            [
+              820,
+              490
+            ],
+            [
+              580,
+              810
+            ]
+          ],
+          "pinAnchor": [
+            500,
+            540
+          ]
+        },
+        {
+          "roomId": "kitchen-dining",
+          "label": {
+            "tr": "Şef Mutfağı & Yemek",
+            "en": "Kitchen & Dining"
+          },
+          "areaSqm": 26,
+          "polygon": [
+            [
+              550,
+              255
+            ],
+            [
+              635,
+              215
+            ],
+            [
+              815,
+              345
+            ],
+            [
+              805,
+              490
+            ],
+            [
+              695,
+              585
+            ],
+            [
+              550,
+              430
+            ]
+          ],
+          "pinAnchor": [
+            680,
+            410
+          ]
+        },
+        {
+          "roomId": "guest-study",
+          "label": {
+            "tr": "Çalışma & Misafir Odası",
+            "en": "Study & Guest Suite"
+          },
+          "areaSqm": 22,
+          "polygon": [
+            [
+              630,
+              200
+            ],
+            [
+              845,
+              65
+            ],
+            [
+              1030,
+              190
+            ],
+            [
+              840,
+              340
+            ]
+          ],
+          "pinAnchor": [
+            820,
+            210
+          ]
+        },
+        {
+          "roomId": "master-suite",
+          "label": {
+            "tr": "Ebeveyn Süiti",
+            "en": "Master Suite"
+          },
+          "areaSqm": 34,
+          "polygon": [
+            [
+              870,
+              340
+            ],
+            [
+              1030,
+              200
+            ],
+            [
+              1400,
+              400
+            ],
+            [
+              1175,
+              655
+            ],
+            [
+              900,
+              450
+            ]
+          ],
+          "pinAnchor": [
+            1160,
+            460
+          ]
+        }
+      ]
+    },
+    "unit-3plus1-iso": {
+      "id": "unit-3plus1-iso",
+      "typology": "3+1",
+      "name": {
+        "tr": "3+1 Panoramik Boğaz Rezidansı",
+        "en": "3+1 Panoramic Bosphorus Residence"
+      },
+      "image": {
+        "w1920": "/assets/units/unit-3plus1-iso-1920w.webp",
+        "w960": "/assets/units/unit-3plus1-iso-960w.webp",
+        "avif": {
+          "w960": "/assets/units/unit-3plus1-iso-960w.avif",
+          "w1920": "/assets/units/unit-3plus1-iso-1920w.avif"
+        },
+        "intrinsicWidth": 1376,
+        "intrinsicHeight": 768,
+        "width": 1600,
+        "height": 900,
+        "isGenerated": true,
+        "alt": {
+          "tr": "3+1 daire 3D izometrik kesit planı",
+          "en": "3+1 residence 3D isometric cutaway"
+        }
+      },
+      "preserveAspectRatio": "xMidYMid meet",
+      "roomHotspots": [
+        {
+          "roomId": "kitchen-dining",
+          "label": {
+            "tr": "Şef Mutfağı & Yemek",
+            "en": "Kitchen & Dining"
+          },
+          "areaSqm": 34,
+          "polygon": [
+            [
+              230,
+              340
+            ],
+            [
+              455,
+              150
+            ],
+            [
+              660,
+              290
+            ],
+            [
+              530,
+              480
+            ],
+            [
+              320,
+              430
+            ]
+          ],
+          "pinAnchor": [
+            450,
+            320
+          ]
+        },
+        {
+          "roomId": "living-bosphorus",
+          "label": {
+            "tr": "Boğaz Salonu",
+            "en": "Bosphorus Living Room"
+          },
+          "areaSqm": 68,
+          "polygon": [
+            [
+              160,
+              460
+            ],
+            [
+              540,
+              320
+            ],
+            [
+              1060,
+              540
+            ],
+            [
+              1120,
+              730
+            ],
+            [
+              1000,
+              835
+            ],
+            [
+              160,
+              490
+            ]
+          ],
+          "pinAnchor": [
+            680,
+            540
+          ]
+        },
+        {
+          "roomId": "guest-study",
+          "label": {
+            "tr": "Çalışma & Misafir Odası",
+            "en": "Study & Guest Suite"
+          },
+          "areaSqm": 28,
+          "polygon": [
+            [
+              640,
+              210
+            ],
+            [
+              770,
+              80
+            ],
+            [
+              1240,
+              300
+            ],
+            [
+              1080,
+              460
+            ],
+            [
+              640,
+              260
+            ]
+          ],
+          "pinAnchor": [
+            910,
+            250
+          ]
+        },
+        {
+          "roomId": "master-suite",
+          "label": {
+            "tr": "Ebeveyn Süiti",
+            "en": "Master Suite"
+          },
+          "areaSqm": 42,
+          "polygon": [
+            [
+              940,
+              560
+            ],
+            [
+              1240,
+              300
+            ],
+            [
+              1465,
+              410
+            ],
+            [
+              1465,
+              510
+            ],
+            [
+              1145,
+              745
+            ]
+          ],
+          "pinAnchor": [
+            1190,
+            540
+          ]
+        }
+      ]
+    }
+  },
+  "units": [
+    {
+      "id": "unit-0101",
+      "code": "101",
+      "floorId": "floor-01",
+      "slotId": "slot-nw",
+      "templateId": "unit-1plus1-iso",
+      "typology": "1+1",
+      "status": "available",
+      "grossAreaSqm": 108,
+      "netAreaSqm": 82,
+      "terraceAreaSqm": 14,
+      "aspect": {
+        "tr": "Kuzeybatı · Koru",
+        "en": "Northwest · Grove"
+      },
+      "priceTry": 38500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite"
+      ]
+    },
+    {
+      "id": "unit-0102",
+      "code": "102",
+      "floorId": "floor-01",
+      "slotId": "slot-ne",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "reserved",
+      "grossAreaSqm": 162,
+      "netAreaSqm": 134,
+      "terraceAreaSqm": 20,
+      "aspect": {
+        "tr": "Kuzeydoğu · Boğaz",
+        "en": "Northeast · Bosphorus"
+      },
+      "priceTry": 59000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0103",
+      "code": "103",
+      "floorId": "floor-01",
+      "slotId": "slot-sw",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "sold",
+      "grossAreaSqm": 168,
+      "netAreaSqm": 138,
+      "terraceAreaSqm": 22,
+      "aspect": {
+        "tr": "Güneybatı · Park",
+        "en": "Southwest · Park"
+      },
+      "priceTry": 61500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0104",
+      "code": "104",
+      "floorId": "floor-01",
+      "slotId": "slot-se",
+      "templateId": "unit-3plus1-iso",
+      "typology": "3+1",
+      "status": "available",
+      "grossAreaSqm": 228,
+      "netAreaSqm": 186,
+      "terraceAreaSqm": 28,
+      "aspect": {
+        "tr": "Güneydoğu · Boğaz",
+        "en": "Southeast · Bosphorus"
+      },
+      "priceTry": 89000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0201",
+      "code": "201",
+      "floorId": "floor-02",
+      "slotId": "slot-nw",
+      "templateId": "unit-1plus1-iso",
+      "typology": "1+1",
+      "status": "available",
+      "grossAreaSqm": 110,
+      "netAreaSqm": 84,
+      "terraceAreaSqm": 14,
+      "aspect": {
+        "tr": "Kuzeybatı · Koru",
+        "en": "Northwest · Grove"
+      },
+      "priceTry": 41500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite"
+      ]
+    },
+    {
+      "id": "unit-0202",
+      "code": "202",
+      "floorId": "floor-02",
+      "slotId": "slot-ne",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "available",
+      "grossAreaSqm": 165,
+      "netAreaSqm": 136,
+      "terraceAreaSqm": 20,
+      "aspect": {
+        "tr": "Kuzeydoğu · Boğaz",
+        "en": "Northeast · Bosphorus"
+      },
+      "priceTry": 64000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0203",
+      "code": "203",
+      "floorId": "floor-02",
+      "slotId": "slot-sw",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "available",
+      "grossAreaSqm": 170,
+      "netAreaSqm": 139,
+      "terraceAreaSqm": 22,
+      "aspect": {
+        "tr": "Güneybatı · Boğaz",
+        "en": "Southwest · Bosphorus"
+      },
+      "priceTry": 66500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0204",
+      "code": "204",
+      "floorId": "floor-02",
+      "slotId": "slot-se",
+      "templateId": "unit-3plus1-iso",
+      "typology": "3+1",
+      "status": "reserved",
+      "grossAreaSqm": 232,
+      "netAreaSqm": 189,
+      "terraceAreaSqm": 30,
+      "aspect": {
+        "tr": "Güneydoğu · Boğaz",
+        "en": "Southeast · Bosphorus"
+      },
+      "priceTry": 95000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0301",
+      "code": "301",
+      "floorId": "floor-03",
+      "slotId": "slot-nw",
+      "templateId": "unit-1plus1-iso",
+      "typology": "1+1",
+      "status": "available",
+      "grossAreaSqm": 112,
+      "netAreaSqm": 86,
+      "terraceAreaSqm": 14,
+      "aspect": {
+        "tr": "Kuzeybatı · Boğaz",
+        "en": "Northwest · Bosphorus"
+      },
+      "priceTry": 44500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite"
+      ]
+    },
+    {
+      "id": "unit-0302",
+      "code": "302",
+      "floorId": "floor-03",
+      "slotId": "slot-ne",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "available",
+      "grossAreaSqm": 168,
+      "netAreaSqm": 138,
+      "terraceAreaSqm": 22,
+      "aspect": {
+        "tr": "Kuzeydoğu · Boğaz",
+        "en": "Northeast · Bosphorus"
+      },
+      "priceTry": 68500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0303",
+      "code": "303",
+      "floorId": "floor-03",
+      "slotId": "slot-sw",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "reserved",
+      "grossAreaSqm": 172,
+      "netAreaSqm": 140,
+      "terraceAreaSqm": 24,
+      "aspect": {
+        "tr": "Güneybatı · Boğaz",
+        "en": "Southwest · Bosphorus"
+      },
+      "priceTry": 71000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0304",
+      "code": "304",
+      "floorId": "floor-03",
+      "slotId": "slot-se",
+      "templateId": "unit-3plus1-iso",
+      "typology": "3+1",
+      "status": "available",
+      "grossAreaSqm": 236,
+      "netAreaSqm": 192,
+      "terraceAreaSqm": 32,
+      "aspect": {
+        "tr": "Güneydoğu · Boğaz",
+        "en": "Southeast · Bosphorus"
+      },
+      "priceTry": 102000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0401",
+      "code": "401",
+      "floorId": "floor-04",
+      "slotId": "slot-nw",
+      "templateId": "unit-1plus1-iso",
+      "typology": "1+1",
+      "status": "reserved",
+      "grossAreaSqm": 112,
+      "netAreaSqm": 86,
+      "terraceAreaSqm": 14,
+      "aspect": {
+        "tr": "Kuzeybatı · Boğaz",
+        "en": "Northwest · Bosphorus"
+      },
+      "priceTry": 47000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite"
+      ]
+    },
+    {
+      "id": "unit-0402",
+      "code": "402",
+      "floorId": "floor-04",
+      "slotId": "slot-ne",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "available",
+      "grossAreaSqm": 168,
+      "netAreaSqm": 138,
+      "terraceAreaSqm": 22,
+      "aspect": {
+        "tr": "Kuzeydoğu · Boğaz",
+        "en": "Northeast · Bosphorus"
+      },
+      "priceTry": 72500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0403",
+      "code": "403",
+      "floorId": "floor-04",
+      "slotId": "slot-sw",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "available",
+      "grossAreaSqm": 172,
+      "netAreaSqm": 140,
+      "terraceAreaSqm": 24,
+      "aspect": {
+        "tr": "Güneybatı · Boğaz",
+        "en": "Southwest · Bosphorus"
+      },
+      "priceTry": 74500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0404",
+      "code": "404",
+      "floorId": "floor-04",
+      "slotId": "slot-se",
+      "templateId": "unit-3plus1-iso",
+      "typology": "3+1",
+      "status": "available",
+      "grossAreaSqm": 236,
+      "netAreaSqm": 192,
+      "terraceAreaSqm": 32,
+      "aspect": {
+        "tr": "Güneydoğu · Boğaz",
+        "en": "Southeast · Bosphorus"
+      },
+      "priceTry": 108000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0501",
+      "code": "501",
+      "floorId": "floor-05",
+      "slotId": "slot-nw",
+      "templateId": "unit-1plus1-iso",
+      "typology": "1+1",
+      "status": "sold",
+      "grossAreaSqm": 112,
+      "netAreaSqm": 86,
+      "terraceAreaSqm": 14,
+      "aspect": {
+        "tr": "Kuzeybatı · Boğaz",
+        "en": "Northwest · Bosphorus"
+      },
+      "priceTry": 49500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite"
+      ]
+    },
+    {
+      "id": "unit-0502",
+      "code": "502",
+      "floorId": "floor-05",
+      "slotId": "slot-ne",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "available",
+      "grossAreaSqm": 168,
+      "netAreaSqm": 138,
+      "terraceAreaSqm": 22,
+      "aspect": {
+        "tr": "Kuzeydoğu · Boğaz",
+        "en": "Northeast · Bosphorus"
+      },
+      "priceTry": 76000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0503",
+      "code": "503",
+      "floorId": "floor-05",
+      "slotId": "slot-sw",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "reserved",
+      "grossAreaSqm": 172,
+      "netAreaSqm": 140,
+      "terraceAreaSqm": 24,
+      "aspect": {
+        "tr": "Güneybatı · Boğaz",
+        "en": "Southwest · Bosphorus"
+      },
+      "priceTry": 78500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0504",
+      "code": "504",
+      "floorId": "floor-05",
+      "slotId": "slot-se",
+      "templateId": "unit-3plus1-iso",
+      "typology": "3+1",
+      "status": "available",
+      "grossAreaSqm": 236,
+      "netAreaSqm": 192,
+      "terraceAreaSqm": 32,
+      "aspect": {
+        "tr": "Güneydoğu · Boğaz",
+        "en": "Southeast · Bosphorus"
+      },
+      "priceTry": 114000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0601",
+      "code": "601",
+      "floorId": "floor-06",
+      "slotId": "slot-nw",
+      "templateId": "unit-1plus1-iso",
+      "typology": "1+1",
+      "status": "available",
+      "grossAreaSqm": 114,
+      "netAreaSqm": 88,
+      "terraceAreaSqm": 14,
+      "aspect": {
+        "tr": "Kuzeybatı · Boğaz",
+        "en": "Northwest · Bosphorus"
+      },
+      "priceTry": 52500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite"
+      ]
+    },
+    {
+      "id": "unit-0602",
+      "code": "602",
+      "floorId": "floor-06",
+      "slotId": "slot-ne",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "available",
+      "grossAreaSqm": 170,
+      "netAreaSqm": 139,
+      "terraceAreaSqm": 22,
+      "aspect": {
+        "tr": "Kuzeydoğu · Boğaz",
+        "en": "Northeast · Bosphorus"
+      },
+      "priceTry": 80500000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0603",
+      "code": "603",
+      "floorId": "floor-06",
+      "slotId": "slot-sw",
+      "templateId": "unit-2plus1-iso",
+      "typology": "2+1",
+      "status": "sold",
+      "grossAreaSqm": 174,
+      "netAreaSqm": 142,
+      "terraceAreaSqm": 24,
+      "aspect": {
+        "tr": "Güneybatı · Boğaz",
+        "en": "Southwest · Bosphorus"
+      },
+      "priceTry": 83000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0604",
+      "code": "604",
+      "floorId": "floor-06",
+      "slotId": "slot-se",
+      "templateId": "unit-3plus1-iso",
+      "typology": "3+1",
+      "status": "available",
+      "grossAreaSqm": 238,
+      "netAreaSqm": 194,
+      "terraceAreaSqm": 32,
+      "aspect": {
+        "tr": "Güneydoğu · Boğaz",
+        "en": "Southeast · Bosphorus"
+      },
+      "priceTry": 122000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0701",
+      "code": "701",
+      "floorId": "floor-07",
+      "slotId": "slot-west-ph",
+      "templateId": "unit-3plus1-iso",
+      "typology": "penthouse",
+      "status": "available",
+      "grossAreaSqm": 340,
+      "netAreaSqm": 278,
+      "terraceAreaSqm": 62,
+      "aspect": {
+        "tr": "Batı · 270° Boğaz",
+        "en": "West · 270° Bosphorus"
+      },
+      "priceTry": 185000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    },
+    {
+      "id": "unit-0702",
+      "code": "702",
+      "floorId": "floor-07",
+      "slotId": "slot-east-ph",
+      "templateId": "unit-3plus1-iso",
+      "typology": "penthouse",
+      "status": "reserved",
+      "grossAreaSqm": 355,
+      "netAreaSqm": 290,
+      "terraceAreaSqm": 65,
+      "aspect": {
+        "tr": "Doğu · 270° Boğaz",
+        "en": "East · 270° Bosphorus"
+      },
+      "priceTry": 196000000,
+      "roomIds": [
+        "living-bosphorus",
+        "kitchen-dining",
+        "master-suite",
+        "guest-study"
+      ]
+    }
+  ],
+  "roomGalleries": {
+    "living-bosphorus": {
+      "id": "living-bosphorus",
+      "name": {
+        "tr": "Boğaz Salonu",
+        "en": "Bosphorus Living Room"
+      },
+      "description": {
+        "tr": "Yerden tavana bronz doğrama camlar, Roma gümüş traverteni ve kesintisiz Boğaz ufku.",
+        "en": "Floor-to-ceiling bronze glazing, Roman Silver travertine, and uninterrupted Bosphorus horizon."
+      },
+      "defaultStyle": "modern-luxury",
+      "variants": {
+        "empty": {
+          "w1920": "/assets/rooms/living-bosphorus-empty-1920w.webp",
+          "w960": "/assets/rooms/living-bosphorus-empty-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/living-bosphorus-empty-960w.avif",
+            "w1920": "/assets/rooms/living-bosphorus-empty-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Boğaz Salonu boş mimari kabuk görünümü",
+            "en": "Bosphorus Living Room bare architectural shell"
+          }
+        },
+        "modern-luxury": {
+          "w1920": "/assets/rooms/living-bosphorus-modern-luxury-1920w.webp",
+          "w960": "/assets/rooms/living-bosphorus-modern-luxury-960w.webp",
+          "w2560": "/assets/rooms/living-bosphorus-modern-luxury-2560w.webp",
+          "avif": {
+            "w960": "/assets/rooms/living-bosphorus-modern-luxury-960w.avif",
+            "w1920": "/assets/rooms/living-bosphorus-modern-luxury-1920w.avif",
+            "w2560": "/assets/rooms/living-bosphorus-modern-luxury-2560w.avif"
+          },
+          "intrinsicWidth": 2752,
+          "intrinsicHeight": 1536,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Boğaz Salonu Modern Lüks dekorasyon konsepti",
+            "en": "Bosphorus Living Room Modern Luxury interior concept"
+          }
+        },
+        "minimalist": {
+          "w1920": "/assets/rooms/living-bosphorus-minimalist-1920w.webp",
+          "w960": "/assets/rooms/living-bosphorus-minimalist-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/living-bosphorus-minimalist-960w.avif",
+            "w1920": "/assets/rooms/living-bosphorus-minimalist-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Boğaz Salonu Minimalist dekorasyon konsepti",
+            "en": "Bosphorus Living Room Minimalist interior concept"
+          }
+        },
+        "japandi": {
+          "w1920": "/assets/rooms/living-bosphorus-japandi-1920w.webp",
+          "w960": "/assets/rooms/living-bosphorus-japandi-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/living-bosphorus-japandi-960w.avif",
+            "w1920": "/assets/rooms/living-bosphorus-japandi-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Boğaz Salonu Japandi dekorasyon konsepti",
+            "en": "Bosphorus Living Room Japandi interior concept"
+          }
+        }
+      },
+      "portals": [
+        {
+          "id": "living-to-kitchen",
+          "targetRoomId": "kitchen-dining",
+          "label": {
+            "tr": "Şef Mutfağı",
+            "en": "Chef's Kitchen"
+          },
+          "anchor": {
+            "x": 225,
+            "y": 470
+          },
+          "direction": "left"
+        },
+        {
+          "id": "living-to-study",
+          "targetRoomId": "guest-study",
+          "label": {
+            "tr": "Çalışma Odası",
+            "en": "Guest Study"
+          },
+          "anchor": {
+            "x": 425,
+            "y": 560
+          },
+          "direction": "back-left"
+        },
+        {
+          "id": "living-to-master",
+          "targetRoomId": "master-suite",
+          "label": {
+            "tr": "Ebeveyn Süiti",
+            "en": "Master Suite"
+          },
+          "anchor": {
+            "x": 1350,
+            "y": 495
+          },
+          "direction": "right"
+        }
+      ]
+    },
+    "kitchen-dining": {
+      "id": "kitchen-dining",
+      "name": {
+        "tr": "Şef Mutfağı & Yemek",
+        "en": "Kitchen & Dining"
+      },
+      "description": {
+        "tr": "Monolitik doğal taş ada, entegre ankastre sistem ve davetkar yemek alanı.",
+        "en": "Monolithic natural stone island, concealed appliances, and architectural dining gallery."
+      },
+      "defaultStyle": "modern-luxury",
+      "variants": {
+        "empty": {
+          "w1920": "/assets/rooms/kitchen-dining-empty-1920w.webp",
+          "w960": "/assets/rooms/kitchen-dining-empty-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/kitchen-dining-empty-960w.avif",
+            "w1920": "/assets/rooms/kitchen-dining-empty-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Mutfak ve Yemek alanı boş mimari kabuk görünümü",
+            "en": "Kitchen and Dining bare architectural shell"
+          }
+        },
+        "modern-luxury": {
+          "w1920": "/assets/rooms/kitchen-dining-modern-luxury-1920w.webp",
+          "w960": "/assets/rooms/kitchen-dining-modern-luxury-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/kitchen-dining-modern-luxury-960w.avif",
+            "w1920": "/assets/rooms/kitchen-dining-modern-luxury-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Mutfak ve Yemek alanı Modern Lüks konsepti",
+            "en": "Kitchen and Dining Modern Luxury concept"
+          }
+        },
+        "minimalist": {
+          "w1920": "/assets/rooms/kitchen-dining-minimalist-1920w.webp",
+          "w960": "/assets/rooms/kitchen-dining-minimalist-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/kitchen-dining-minimalist-960w.avif",
+            "w1920": "/assets/rooms/kitchen-dining-minimalist-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Mutfak ve Yemek alanı Minimalist konsepti",
+            "en": "Kitchen and Dining Minimalist concept"
+          }
+        },
+        "japandi": {
+          "w1920": "/assets/rooms/kitchen-dining-japandi-1920w.webp",
+          "w960": "/assets/rooms/kitchen-dining-japandi-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/kitchen-dining-japandi-960w.avif",
+            "w1920": "/assets/rooms/kitchen-dining-japandi-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Mutfak ve Yemek alanı Japandi konsepti",
+            "en": "Kitchen and Dining Japandi concept"
+          }
+        }
+      },
+      "portals": [
+        {
+          "id": "kitchen-to-living",
+          "targetRoomId": "living-bosphorus",
+          "label": {
+            "tr": "Boğaz Salonu",
+            "en": "Bosphorus Living"
+          },
+          "anchor": {
+            "x": 240,
+            "y": 510
+          },
+          "direction": "left"
+        },
+        {
+          "id": "kitchen-to-master",
+          "targetRoomId": "master-suite",
+          "label": {
+            "tr": "Ebeveyn Süiti",
+            "en": "Master Suite"
+          },
+          "anchor": {
+            "x": 1370,
+            "y": 465
+          },
+          "direction": "right"
+        }
+      ]
+    },
+    "master-suite": {
+      "id": "master-suite",
+      "name": {
+        "tr": "Ebeveyn Süiti",
+        "en": "Master Suite"
+      },
+      "description": {
+        "tr": "Akustik meşe paneller, 2700K gizli koy aydınlatması ve özel giyinme koridoru.",
+        "en": "Acoustic white oak paneling, 2700K indirect cove lighting, and private dressing corridor."
+      },
+      "defaultStyle": "modern-luxury",
+      "variants": {
+        "empty": {
+          "w1920": "/assets/rooms/master-suite-empty-1920w.webp",
+          "w960": "/assets/rooms/master-suite-empty-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/master-suite-empty-960w.avif",
+            "w1920": "/assets/rooms/master-suite-empty-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Ebeveyn Süiti boş mimari kabuk görünümü",
+            "en": "Master Suite bare architectural shell"
+          }
+        },
+        "modern-luxury": {
+          "w1920": "/assets/rooms/master-suite-modern-luxury-1920w.webp",
+          "w960": "/assets/rooms/master-suite-modern-luxury-960w.webp",
+          "width": 1600,
+          "height": 900,
+          "isGenerated": false,
+          "alt": {
+            "tr": "Ebeveyn Süiti Modern Lüks konsepti",
+            "en": "Master Suite Modern Luxury concept"
+          }
+        },
+        "minimalist": {
+          "w1920": "/assets/rooms/master-suite-minimalist-1920w.webp",
+          "w960": "/assets/rooms/master-suite-minimalist-960w.webp",
+          "width": 1600,
+          "height": 900,
+          "isGenerated": false,
+          "alt": {
+            "tr": "Ebeveyn Süiti Minimalist konsepti",
+            "en": "Master Suite Minimalist concept"
+          }
+        },
+        "japandi": {
+          "w1920": "/assets/rooms/master-suite-japandi-1920w.webp",
+          "w960": "/assets/rooms/master-suite-japandi-960w.webp",
+          "width": 1600,
+          "height": 900,
+          "isGenerated": false,
+          "alt": {
+            "tr": "Ebeveyn Süiti Japandi konsepti",
+            "en": "Master Suite Japandi concept"
+          }
+        }
+      },
+      "portals": [
+        {
+          "id": "master-to-living",
+          "targetRoomId": "living-bosphorus",
+          "label": {
+            "tr": "Boğaz Salonu",
+            "en": "Bosphorus Living"
+          },
+          "anchor": {
+            "x": 1335,
+            "y": 495
+          },
+          "direction": "right"
+        },
+        {
+          "id": "master-to-study",
+          "targetRoomId": "guest-study",
+          "label": {
+            "tr": "Çalışma Odası",
+            "en": "Guest Study"
+          },
+          "anchor": {
+            "x": 245,
+            "y": 505
+          },
+          "direction": "left"
+        }
+      ]
+    },
+    "guest-study": {
+      "id": "guest-study",
+      "name": {
+        "tr": "Çalışma & Misafir Odası",
+        "en": "Study & Guest Suite"
+      },
+      "description": {
+        "tr": "Esnek yaşam alanı; kütüphane nişi ve misafir süitine dönüşebilen yalın plan.",
+        "en": "Adaptable sanctuary featuring integrated library joinery and tranquil guest proportions."
+      },
+      "defaultStyle": "modern-luxury",
+      "variants": {
+        "empty": {
+          "w1920": "/assets/rooms/guest-study-empty-1920w.webp",
+          "w960": "/assets/rooms/guest-study-empty-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/guest-study-empty-960w.avif",
+            "w1920": "/assets/rooms/guest-study-empty-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
+          "width": 1600,
+          "height": 900,
+          "isGenerated": true,
+          "alt": {
+            "tr": "Çalışma ve Misafir Odası boş mimari kabuk görünümü",
+            "en": "Study and Guest Suite bare architectural shell"
+          }
+        },
+        "modern-luxury": {
+          "w1920": "/assets/rooms/guest-study-modern-luxury-1920w.webp",
+          "w960": "/assets/rooms/guest-study-modern-luxury-960w.webp",
+          "width": 1600,
+          "height": 900,
+          "isGenerated": false,
+          "alt": {
+            "tr": "Çalışma ve Misafir Odası Modern Lüks konsepti",
+            "en": "Study and Guest Suite Modern Luxury concept"
+          }
+        },
+        "minimalist": {
+          "w1920": "/assets/rooms/guest-study-minimalist-1920w.webp",
+          "w960": "/assets/rooms/guest-study-minimalist-960w.webp",
+          "width": 1600,
+          "height": 900,
+          "isGenerated": false,
+          "alt": {
+            "tr": "Çalışma ve Misafir Odası Minimalist konsepti",
+            "en": "Study and Guest Suite Minimalist concept"
+          }
+        },
+        "japandi": {
+          "w1920": "/assets/rooms/guest-study-japandi-1920w.webp",
+          "w960": "/assets/rooms/guest-study-japandi-960w.webp",
+          "width": 1600,
+          "height": 900,
+          "isGenerated": false,
+          "alt": {
+            "tr": "Çalışma ve Misafir Odası Japandi konsepti",
+            "en": "Study and Guest Suite Japandi concept"
+          }
+        }
+      },
+      "portals": [
+        {
+          "id": "study-to-living",
+          "targetRoomId": "living-bosphorus",
+          "label": {
+            "tr": "Boğaz Salonu",
+            "en": "Bosphorus Living"
+          },
+          "anchor": {
+            "x": 245,
+            "y": 515
+          },
+          "direction": "left"
+        },
+        {
+          "id": "study-to-master",
+          "targetRoomId": "master-suite",
+          "label": {
+            "tr": "Ebeveyn Süiti",
+            "en": "Master Suite"
+          },
+          "anchor": {
+            "x": 1210,
+            "y": 515
+          },
+          "direction": "right"
+        }
+      ]
+    }
+  },
+  "fxSnapshot": {
+    "baseCurrency": "TRY",
+    "rates": {
+      "TRY": 1,
+      "USD": 0.0285,
+      "EUR": 0.0265
+    },
+    "asOfIso": "2026-11-22T12:00:00Z",
+    "isIndicative": true
+  }
+}

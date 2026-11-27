@@ -1,0 +1,13 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+output/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+
+# Logs & OS metadata
+*.log
+.DS_Store

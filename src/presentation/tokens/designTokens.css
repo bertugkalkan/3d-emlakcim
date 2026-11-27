@@ -1,0 +1,150 @@
+:root {
+  color-scheme: dark;
+
+  /* Quiet Luxury Surface & Canvas Palette */
+  --bg-studio: #121211;
+  --bg-elevated: #1c1b19;
+  --bg-glass: rgba(18, 18, 17, 0.78);
+  --bg-glass-editorial: rgba(18, 18, 17, 0.66);
+
+  /* Editorial Edge & Vignette Scrims (WCAG >= 4.5:1 text legibility over imagery) */
+  --scrim-editorial-bl: linear-gradient(
+    15deg,
+    rgba(18, 18, 17, 0.82) 0%,
+    rgba(18, 18, 17, 0.42) 45%,
+    transparent 100%
+  );
+  --scrim-top-edge: linear-gradient(
+    180deg,
+    rgba(18, 18, 17, 0.74) 0%,
+    rgba(18, 18, 17, 0.28) 65%,
+    transparent 100%
+  );
+
+  /* Travertine & Warm Slate Typography */
+  --text-primary: #f5f2eb;
+  --text-secondary: #b8b2a6;
+
+  /* Matte Champagne Brass Accent */
+  --accent-brass: #c5a880;
+  --accent-brass-fill: rgba(197, 168, 128, 0.22);
+
+  /* Architectural Hairline Borders */
+  --border-hairline: rgba(245, 242, 235, 0.14);
+
+  /* Matte Inventory Status Palette (WCAG Contrast Safe, Zero Neon) */
+  --status-available: #6e8f78;
+  --status-reserved: #b58e5c;
+  --status-sold: #6b6862;
+
+  /* Editorial Typography Stacks */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Motion Timing */
+  --stage-transition-duration: 380ms;
+  --stage-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ui-transition-duration: 180ms;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-studio);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-block-size: 100dvh;
+    background-color: var(--bg-studio);
+    color: var(--text-primary);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :where(a:any-link, button, [role='button'], input, select, [tabindex]):focus-visible {
+    outline: 2px solid var(--accent-brass);
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans-editorial {
+  font-family: var(--font-sans);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-panel {
+  background-color: var(--bg-glass);
+  border: 1px solid var(--border-hairline);
+  backdrop-filter: blur(14px);
+}
+
+/* Visually hidden utility keeping focusable skip links visible on focus */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Motion: dampen spatial movement under reduced motion without disabling color feedback */
+.stage-motion {
+  transition-property: opacity, transform;
+  transition-duration: var(--stage-transition-duration);
+  transition-timing-function: var(--stage-ease);
+
+  @media (prefers-reduced-motion: reduce) {
+    transition-property: opacity;
+    transition-duration: 120ms;
+  }
+}
+
+.interactive-surface {
+  transition-property: color, background-color, border-color, fill, stroke, fill-opacity, stroke-opacity;
+  transition-duration: var(--ui-transition-duration);
+  transition-timing-function: ease-out;
+}
+
+.svg-hotspot-poly {
+  cursor: pointer;
+  outline: none;
+  transition: fill 180ms ease-out, stroke 180ms ease-out, stroke-width 180ms ease-out;
+}
+
+.svg-hotspot-poly:focus-visible {
+  outline: 3px solid var(--accent-brass);
+  outline-offset: 2px;
+}
+
+.drawer-scroll-region {
+  overscroll-behavior: contain;
+}
+
+.safe-bottom-pad {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom, 0px));
+}
