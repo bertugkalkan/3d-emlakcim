@@ -1961,9 +1961,15 @@
         "modern-luxury": {
           "w1920": "/assets/rooms/master-suite-modern-luxury-1920w.webp",
           "w960": "/assets/rooms/master-suite-modern-luxury-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/master-suite-modern-luxury-960w.avif",
+            "w1920": "/assets/rooms/master-suite-modern-luxury-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
           "width": 1600,
           "height": 900,
-          "isGenerated": false,
+          "isGenerated": true,
           "alt": {
             "tr": "Ebeveyn Süiti Modern Lüks konsepti",
             "en": "Master Suite Modern Luxury concept"
@@ -1972,9 +1978,15 @@
         "minimalist": {
           "w1920": "/assets/rooms/master-suite-minimalist-1920w.webp",
           "w960": "/assets/rooms/master-suite-minimalist-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/master-suite-minimalist-960w.avif",
+            "w1920": "/assets/rooms/master-suite-minimalist-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
           "width": 1600,
           "height": 900,
-          "isGenerated": false,
+          "isGenerated": true,
           "alt": {
             "tr": "Ebeveyn Süiti Minimalist konsepti",
             "en": "Master Suite Minimalist concept"
@@ -1983,9 +1995,15 @@
         "japandi": {
           "w1920": "/assets/rooms/master-suite-japandi-1920w.webp",
           "w960": "/assets/rooms/master-suite-japandi-960w.webp",
+          "avif": {
+            "w960": "/assets/rooms/master-suite-japandi-960w.avif",
+            "w1920": "/assets/rooms/master-suite-japandi-1920w.avif"
+          },
+          "intrinsicWidth": 1376,
+          "intrinsicHeight": 768,
           "width": 1600,
           "height": 900,
-          "isGenerated": false,
+          "isGenerated": true,
           "alt": {
             "tr": "Ebeveyn Süiti Japandi konsepti",
             "en": "Master Suite Japandi concept"

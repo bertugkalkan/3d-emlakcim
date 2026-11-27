@@ -234,7 +234,7 @@ describe('V3 Quiet Luxury Chrome Components (D3=A, D4=A, D5=A)', () => {
         <RoomStyleToolbar
           manifest={manifest}
           unitId="unit-0302"
-          activeRoomId="master-suite"
+          activeRoomId="guest-study"
           activeStyle="japandi"
           furnished={true}
           locale="tr"

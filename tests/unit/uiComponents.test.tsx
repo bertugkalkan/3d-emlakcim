@@ -88,14 +88,14 @@ describe('M3 Stage & M4 Chrome UI Components (SSR Markup Verification)', () => {
     const pendingHtml = renderToStaticMarkup(
       <DoubleBufferedRoomViewer
         manifest={manifest}
-        roomId="master-suite"
+        roomId="guest-study"
         style="japandi"
         furnished={true}
         locale="tr"
       />,
     );
-    expect(pendingHtml).toContain('/assets/rooms/master-suite-empty-1920w.webp');
-    expect(pendingHtml).not.toContain('master-suite-japandi-1920w.webp');
+    expect(pendingHtml).toContain('/assets/rooms/guest-study-empty-1920w.webp');
+    expect(pendingHtml).not.toContain('guest-study-japandi-1920w.webp');
     expect(pendingHtml).toContain('data-testid="concept-pending-banner"');
     expect(pendingHtml).toContain('Boş Mimari Kabuk');
 

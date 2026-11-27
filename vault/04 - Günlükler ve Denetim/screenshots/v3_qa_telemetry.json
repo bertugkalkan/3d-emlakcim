@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-27T18:02:02.476Z",
+  "timestamp": "2026-11-27T18:54:25.484Z",
   "baseUrl": "http://127.0.0.1:5173/",
-  "totalChecks": 65,
-  "passedChecks": 65,
+  "totalChecks": 66,
+  "passedChecks": 66,
   "failedChecks": 0,
   "results": [
     {
@@ -108,7 +108,7 @@
     {
       "name": "Desktop Step 4: Modern Lüks (Furnished) loaded & contextual Back=\"Daire Planına Dön\"",
       "passed": true,
-      "details": "src=http://127.0.0.1:5173/assets/rooms/living-bosphorus-modern-luxury-1920w.avif (1920x1072), back=\"←\nDaire Planına Dön\", sha256=664d6b4c552182..."
+      "details": "src=http://127.0.0.1:5173/assets/rooms/living-bosphorus-modern-luxury-1920w.avif (1920x1072), back=\"←\nDaire Planına Dön\", sha256=98c7d48746db6e..."
     },
     {
       "name": "Desktop Step 4: Frameless caption & floating RoomStyleToolbar fit inside 900px viewport with 0 overlap",
@@ -136,7 +136,12 @@
       "details": "min=http://127.0.0.1:5173/assets/rooms/kitchen-dining-minimalist-1920w.avif (1376x768), jap=http://127.0.0.1:5173/assets/rooms/kitchen-dining-japandi-1920w.avif (1376x768), httpErrors=0"
     },
     {
-      "name": "Desktop Step 4: Pending room style (master-suite Modern Lüks) emits 0 HTTP 404s & shows role=\"status\" banner",
+      "name": "Desktop Step 4 (#41 Phase B): master-suite Modern Lüks, Minimalist & Japandi load real renders with 0 HTTP 404 & 0 pending banners",
+      "passed": true,
+      "details": "mod=http://127.0.0.1:5173/assets/rooms/master-suite-modern-luxury-1920w.avif, min=http://127.0.0.1:5173/assets/rooms/master-suite-minimalist-1920w.avif, jap=http://127.0.0.1:5173/assets/rooms/master-suite-japandi-1920w.avif, httpErrors=0"
+    },
+    {
+      "name": "Desktop Step 4: Pending room style (guest-study Modern Lüks) emits 0 HTTP 404s & shows role=\"status\" banner",
       "passed": true,
       "details": "role=status, newHttpErrors=0"
     },

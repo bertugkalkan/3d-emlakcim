@@ -1138,31 +1138,99 @@ async function runDesktopSuite(browser) {
     `min=${kitchenMinInfo.currentSrc} (${kitchenMinInfo.naturalWidth}x${kitchenMinInfo.naturalHeight}), jap=${kitchenJapInfo.currentSrc} (${kitchenJapInfo.naturalWidth}x${kitchenJapInfo.naturalHeight}), httpErrors=${kitchenStyleHttpErrors}`,
   );
 
-  // Switch back to Modern Lüks, then click Kitchen -> Master Suite portal to verify pending concept banner (0 HTTP 404s)
+  // Switch back to Modern Lüks, then click Kitchen -> Master Suite portal to verify ALL 3 newly generated (#41) master-suite styles (0 HTTP 404, 0 pending)
+  await page.locator('[data-testid="style-btn-modern-luxury"]').click();
+  await waitForMotionSettled(page, 420);
+  const httpErrorsBeforeMaster = telemetry.httpErrors.length;
+  await page.locator('[data-testid="room-portal-kitchen-to-master"]').click();
+  await page.waitForFunction(() => {
+    const img = document.querySelector('[data-testid="room-stage-image"]');
+    return (
+      img &&
+      img.complete &&
+      img.naturalWidth >= 800 &&
+      img.currentSrc.includes('master-suite-modern-luxury')
+    );
+  });
+  await waitForMotionSettled(page, 520);
+  const readRoomImgState = () =>
+    roomImgLoc.evaluate((img) => ({
+      complete: img.complete,
+      naturalWidth: img.naturalWidth,
+      naturalHeight: img.naturalHeight,
+      currentSrc: img.currentSrc,
+    }));
+  const masterModInfo = await readRoomImgState();
+  const masterModPending = await page
+    .locator('[data-testid="concept-pending-banner"]')
+    .isVisible()
+    .catch(() => false);
+
+  await page.locator('[data-testid="style-btn-minimalist"]').click();
+  await page.waitForFunction(() => {
+    const img = document.querySelector('[data-testid="room-stage-image"]');
+    return img && img.complete && img.currentSrc.includes('master-suite-minimalist');
+  });
+  await waitForMotionSettled(page, 380);
+  const masterMinInfo = await readRoomImgState();
+  const masterMinPending = await page
+    .locator('[data-testid="concept-pending-banner"]')
+    .isVisible()
+    .catch(() => false);
+
+  await page.locator('[data-testid="style-btn-japandi"]').click();
+  await page.waitForFunction(() => {
+    const img = document.querySelector('[data-testid="room-stage-image"]');
+    return img && img.complete && img.currentSrc.includes('master-suite-japandi');
+  });
+  await waitForMotionSettled(page, 380);
+  const masterJapInfo = await readRoomImgState();
+  const masterJapPending = await page
+    .locator('[data-testid="concept-pending-banner"]')
+    .isVisible()
+    .catch(() => false);
+
+  const masterStyleHttpErrors = telemetry.httpErrors.length - httpErrorsBeforeMaster;
+  record(
+    'Desktop Step 4 (#41 Phase B): master-suite Modern Lüks, Minimalist & Japandi load real renders with 0 HTTP 404 & 0 pending banners',
+    masterModInfo.complete &&
+      masterModInfo.naturalWidth >= 800 &&
+      masterMinInfo.complete &&
+      masterMinInfo.naturalWidth >= 800 &&
+      masterJapInfo.complete &&
+      masterJapInfo.naturalWidth >= 800 &&
+      !masterModPending &&
+      !masterMinPending &&
+      !masterJapPending &&
+      masterStyleHttpErrors === 0,
+    `mod=${masterModInfo.currentSrc}, min=${masterMinInfo.currentSrc}, jap=${masterJapInfo.currentSrc}, httpErrors=${masterStyleHttpErrors}`,
+  );
+
+  // Switch back to Modern Lüks, then click Master -> Guest Study portal to verify remaining pending concept banner (0 HTTP 404s)
   await page.locator('[data-testid="style-btn-modern-luxury"]').click();
   await waitForMotionSettled(page, 420);
   const httpErrorsBeforePending = telemetry.httpErrors.length;
-  await page.locator('[data-testid="room-portal-kitchen-to-master"]').click();
+  await page.locator('[data-testid="room-portal-master-to-study"]').click();
   await page.locator('[data-testid="concept-pending-banner"]').waitFor({ state: 'visible' });
   await waitForMotionSettled(page, 560);
-  const masterBannerRole = await page
+  const studyBannerRole = await page
     .locator('[data-testid="concept-pending-banner"]')
     .getAttribute('role');
-  const masterBannerText = await page
+  const studyBannerText = await page
     .locator('[data-testid="concept-pending-banner"]')
     .innerText();
   const newHttpErrorsDuringPending = telemetry.httpErrors.length - httpErrorsBeforePending;
 
   record(
-    'Desktop Step 4: Pending room style (master-suite Modern Lüks) emits 0 HTTP 404s & shows role="status" banner',
-    masterBannerRole === 'status' &&
-      masterBannerText.trim().length > 10 &&
+    'Desktop Step 4: Pending room style (guest-study Modern Lüks) emits 0 HTTP 404s & shows role="status" banner',
+    studyBannerRole === 'status' &&
+      studyBannerText.trim().length > 10 &&
       newHttpErrorsDuringPending === 0,
-    `role=${masterBannerRole}, newHttpErrors=${newHttpErrorsDuringPending}`,
+    `role=${studyBannerRole}, newHttpErrors=${newHttpErrorsDuringPending}`,
   );
 
-  // Return via Master -> Living portal, then test Kitchen -> Living round-trip
-  await page.locator('[data-testid="room-portal-master-to-living"]').click();
+  // Return via Guest Study -> Living portal
+  await page.locator('[data-testid="room-portal-study-to-living"]').click();
   await page.waitForFunction(() => {
     const img = document.querySelector('[data-testid="room-stage-image"]');
     return (
